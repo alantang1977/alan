@@ -1,4 +1,4 @@
-2026/12/25 02:54,#genre#
+2026/12/25 17:30,#genre#
 
 央视频道,#genre#
 CCTV1,http://110.80.17.38:9999/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0
